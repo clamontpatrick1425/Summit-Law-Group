@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Summit Law Group",
+  "description": "A professional, high-converting legal services website featuring AI-powered assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
